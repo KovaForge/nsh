@@ -1642,6 +1642,8 @@ fn key_equivalent(shortcut: &Shortcut) -> (String, NSEventModifierFlags) {
         Key::End => function(0xF72B),
         Key::PageUp => function(0xF72C),
         Key::PageDown => function(0xF72D),
+        // FORK PATCH: #2: NSPrintScreenFunctionKey.
+        Key::PrintScreen => function(0xF72E),
     };
     let mut mask = NSEventModifierFlags::empty();
     for (on, flag) in [
