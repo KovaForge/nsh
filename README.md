@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This fork is retired and read-only. The maintained fork of Native Shell is [ShareX/nsh](https://github.com/ShareX/nsh) (branch `sharex-lite` for ShareX-Lite). Refer to ShareX/nsh for patches, pins and upstream pull requests.
+
 # Native Shell (NSH)
 
 **Build once, native everywhere.** Native Shell is a native UI framework for iOS, Android, macOS, Windows,
